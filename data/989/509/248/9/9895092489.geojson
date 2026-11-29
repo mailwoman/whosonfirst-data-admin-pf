@@ -9,6 +9,19 @@
     "geom:bbox":"-151.48408,-16.7383,-151.48408,-16.7383",
     "geom:latitude":-16.7383,
     "geom:longitude":-151.48408,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"98758",
+    "gn:asciiname":"Uturaerae",
+    "gn:country_code":"PF",
+    "gn:dem":6,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12043188,
+    "gn:latitude":-16.7383,
+    "gn:longitude":-151.48408,
+    "gn:modification_date":"2024-06-04",
+    "gn:name":"Uturaerae",
+    "gn:timezone":"Pacific/Tahiti",
     "iso:country":"PF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85676731 (Leeward Islands), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12043188: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12043188"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092489,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795933033,
     "wof:name":"Uturaerae",
     "wof:parent_id":85676731,
     "wof:placetype":"locality",

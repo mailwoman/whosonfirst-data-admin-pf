@@ -9,6 +9,19 @@
     "geom:bbox":"-149.29407,-17.73141,-149.29407,-17.73141",
     "geom:latitude":-17.73141,
     "geom:longitude":-149.29407,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"98747",
+    "gn:asciiname":"Aouatchora",
+    "gn:country_code":"PF",
+    "gn:dem":13,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12042337,
+    "gn:latitude":-17.73141,
+    "gn:longitude":-149.29407,
+    "gn:modification_date":"2024-06-04",
+    "gn:name":"Aouatchora",
+    "gn:timezone":"Pacific/Tahiti",
     "iso:country":"PF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85676727 (Windward Islands), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12042337: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12042337"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895052190,
-    "wof:lastmodified":1795735126,
+    "wof:lastmodified":1795933033,
     "wof:name":"Aouatchora",
     "wof:parent_id":85676727,
     "wof:placetype":"locality",

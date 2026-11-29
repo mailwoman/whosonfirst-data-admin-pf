@@ -9,6 +9,19 @@
     "geom:bbox":"-148.2665,-15.82186,-148.2665,-15.82186",
     "geom:latitude":-15.82186,
     "geom:longitude":-148.2665,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"98740",
+    "gn:asciiname":"Vaitepaua",
+    "gn:country_code":"PF",
+    "gn:dem":53,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12043506,
+    "gn:latitude":-15.82186,
+    "gn:longitude":-148.2665,
+    "gn:modification_date":"2024-06-04",
+    "gn:name":"Vaitepaua",
+    "gn:timezone":"Pacific/Tahiti",
     "iso:country":"PF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85676737 (Tuamotu-Gambier), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12043506: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12043506"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895052214,
-    "wof:lastmodified":1795735126,
+    "wof:lastmodified":1795933033,
     "wof:name":"Vaitepaua",
     "wof:parent_id":85676737,
     "wof:placetype":"locality",

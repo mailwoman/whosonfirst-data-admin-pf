@@ -9,6 +9,19 @@
     "geom:bbox":"-147.93561,-15.07353,-147.93561,-15.07353",
     "geom:latitude":-15.07353,
     "geom:longitude":-147.93561,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"98740",
+    "gn:asciiname":"Tereia",
+    "gn:country_code":"PF",
+    "gn:dem":7,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12043335,
+    "gn:latitude":-15.07353,
+    "gn:longitude":-147.93561,
+    "gn:modification_date":"2024-06-04",
+    "gn:name":"Tereia",
+    "gn:timezone":"Pacific/Tahiti",
     "iso:country":"PF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85676737 (Tuamotu-Gambier), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12043335: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12043335"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895052212,
-    "wof:lastmodified":1795735126,
+    "wof:lastmodified":1795933033,
     "wof:name":"Tereia",
     "wof:parent_id":85676737,
     "wof:placetype":"locality",

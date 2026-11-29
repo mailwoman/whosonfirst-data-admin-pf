@@ -9,6 +9,19 @@
     "geom:bbox":"-143.45496,-17.44612,-143.45496,-17.44612",
     "geom:latitude":-17.44612,
     "geom:longitude":-143.45496,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"98726",
+    "gn:asciiname":"Opipine",
+    "gn:country_code":"PF",
+    "gn:dem":5,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12043450,
+    "gn:latitude":-17.44612,
+    "gn:longitude":-143.45496,
+    "gn:modification_date":"2024-06-04",
+    "gn:name":"Opipin\u00e9",
+    "gn:timezone":"Pacific/Tahiti",
     "iso:country":"PF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85676737 (Tuamotu-Gambier), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12043450: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12043450"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895092496,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795933033,
     "wof:name":"Opipin\u00e9",
     "wof:parent_id":85676737,
     "wof:placetype":"locality",

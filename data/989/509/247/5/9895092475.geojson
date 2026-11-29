@@ -9,6 +9,19 @@
     "geom:bbox":"-145.56683,-17.34198,-145.56683,-17.34198",
     "geom:latitude":-17.34198,
     "geom:longitude":-145.56683,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"98711",
+    "gn:asciiname":"Temarie",
+    "gn:country_code":"PF",
+    "gn:dem":10,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12042639,
+    "gn:latitude":-17.34198,
+    "gn:longitude":-145.56683,
+    "gn:modification_date":"2024-06-04",
+    "gn:name":"Temarie",
+    "gn:timezone":"Pacific/Tahiti",
     "iso:country":"PF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85676737 (Tuamotu-Gambier), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12042639: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12042639"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895092475,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795933033,
     "wof:name":"Temarie",
     "wof:parent_id":85676737,
     "wof:placetype":"locality",

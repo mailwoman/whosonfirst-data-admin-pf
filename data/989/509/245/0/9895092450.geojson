@@ -9,6 +9,18 @@
     "geom:bbox":"-138.90371,-9.74465,-138.90371,-9.74465",
     "geom:latitude":-9.74465,
     "geom:longitude":-138.90371,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Eiaone",
+    "gn:country_code":"PF",
+    "gn:dem":14,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12042264,
+    "gn:latitude":-9.74465,
+    "gn:longitude":-138.90371,
+    "gn:modification_date":"2019-05-11",
+    "gn:name":"Eiaone",
+    "gn:timezone":"Pacific/Marquesas",
     "iso:country":"PF",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85676745 (Marquesas Islands), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12042264: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12042264"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895092450,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795933033,
     "wof:name":"Eiaone",
     "wof:parent_id":85676745,
     "wof:placetype":"locality",

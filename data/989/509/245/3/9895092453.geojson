@@ -9,6 +9,19 @@
     "geom:bbox":"-149.31038,-17.64257,-149.31038,-17.64257",
     "geom:latitude":-17.64257,
     "geom:longitude":-149.31038,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"98722",
+    "gn:asciiname":"Paritautia",
+    "gn:country_code":"PF",
+    "gn:dem":51,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12042327,
+    "gn:latitude":-17.64257,
+    "gn:longitude":-149.31038,
+    "gn:modification_date":"2024-06-04",
+    "gn:name":"Paritautia",
+    "gn:timezone":"Pacific/Tahiti",
     "iso:country":"PF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85676727 (Windward Islands), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12042327: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12042327"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092453,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795933033,
     "wof:name":"Paritautia",
     "wof:parent_id":85676727,
     "wof:placetype":"locality",
