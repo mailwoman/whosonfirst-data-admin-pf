@@ -9,6 +9,19 @@
     "geom:bbox":"-147.6484,-14.95877,-147.6484,-14.95877",
     "geom:latitude":-14.95877,
     "geom:longitude":-147.6484,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"98740",
+    "gn:asciiname":"Taamoi",
+    "gn:country_code":"PF",
+    "gn:dem":6,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12042952,
+    "gn:latitude":-14.95877,
+    "gn:longitude":-147.6484,
+    "gn:modification_date":"2024-06-04",
+    "gn:name":"Taamoi",
+    "gn:timezone":"Pacific/Tahiti",
     "iso:country":"PF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85676737 (Tuamotu-Gambier), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12042952: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12042952"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895092481,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795933033,
     "wof:name":"Taamoi",
     "wof:parent_id":85676737,
     "wof:placetype":"locality",

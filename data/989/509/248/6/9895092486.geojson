@@ -9,6 +9,19 @@
     "geom:bbox":"-145.03841,-14.47289,-145.03841,-14.47289",
     "geom:latitude":-14.47289,
     "geom:longitude":-145.03841,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"98749",
+    "gn:asciiname":"Teavaroa",
+    "gn:country_code":"PF",
+    "gn:dem":9,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12043109,
+    "gn:latitude":-14.47289,
+    "gn:longitude":-145.03841,
+    "gn:modification_date":"2024-06-04",
+    "gn:name":"Teavaroa",
+    "gn:timezone":"Pacific/Tahiti",
     "iso:country":"PF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85676737 (Tuamotu-Gambier), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12043109: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12043109"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895092486,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795933033,
     "wof:name":"Teavaroa",
     "wof:parent_id":85676737,
     "wof:placetype":"locality",

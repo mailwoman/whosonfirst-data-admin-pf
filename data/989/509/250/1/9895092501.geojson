@@ -9,6 +9,19 @@
     "geom:bbox":"-149.45589,-23.34688,-149.45589,-23.34688",
     "geom:latitude":-23.34688,
     "geom:longitude":-149.45589,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"98753",
+    "gn:asciiname":"Taahuaia",
+    "gn:country_code":"PF",
+    "gn:dem":10,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12043876,
+    "gn:latitude":-23.34688,
+    "gn:longitude":-149.45589,
+    "gn:modification_date":"2024-06-04",
+    "gn:name":"Taahuaia",
+    "gn:timezone":"Pacific/Tahiti",
     "iso:country":"PF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85676741 (Austral Islands), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12043876: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12043876"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092501,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795933033,
     "wof:name":"Taahuaia",
     "wof:parent_id":85676741,
     "wof:placetype":"locality",

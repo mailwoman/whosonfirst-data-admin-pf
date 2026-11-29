@@ -9,6 +9,19 @@
     "geom:bbox":"-151.00824,-16.7689,-151.00824,-16.7689",
     "geom:latitude":-16.7689,
     "geom:longitude":-151.00824,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"98724",
+    "gn:asciiname":"Vaioa",
+    "gn:country_code":"PF",
+    "gn:dem":10,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12043139,
+    "gn:latitude":-16.7689,
+    "gn:longitude":-151.00824,
+    "gn:modification_date":"2024-06-04",
+    "gn:name":"Vaioa",
+    "gn:timezone":"Pacific/Tahiti",
     "iso:country":"PF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85676731 (Leeward Islands), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12043139: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12043139"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092487,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795933033,
     "wof:name":"Vaioa",
     "wof:parent_id":85676731,
     "wof:placetype":"locality",

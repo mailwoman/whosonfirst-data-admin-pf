@@ -9,6 +9,18 @@
     "geom:bbox":"-145.47914,-17.39742,-145.47914,-17.39742",
     "geom:latitude":-17.39742,
     "geom:longitude":-145.47914,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Herengao",
+    "gn:country_code":"PF",
+    "gn:dem":6,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12042557,
+    "gn:latitude":-17.39742,
+    "gn:longitude":-145.47914,
+    "gn:modification_date":"2019-05-11",
+    "gn:name":"Herengao",
+    "gn:timezone":"Pacific/Tahiti",
     "iso:country":"PF",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85676737 (Tuamotu-Gambier), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12042557: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12042557"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895092473,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795933033,
     "wof:name":"Herengao",
     "wof:parent_id":85676737,
     "wof:placetype":"locality",

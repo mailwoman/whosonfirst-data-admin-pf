@@ -9,6 +9,19 @@
     "geom:bbox":"-151.44371,-16.61352,-151.44371,-16.61352",
     "geom:latitude":-16.61352,
     "geom:longitude":-151.44371,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"98745",
+    "gn:asciiname":"Papahoro",
+    "gn:country_code":"PF",
+    "gn:dem":5,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12043355,
+    "gn:latitude":-16.61352,
+    "gn:longitude":-151.44371,
+    "gn:modification_date":"2024-06-04",
+    "gn:name":"Papahoro",
+    "gn:timezone":"Pacific/Tahiti",
     "iso:country":"PF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85676731 (Leeward Islands), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12043355: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12043355"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895052213,
-    "wof:lastmodified":1795735126,
+    "wof:lastmodified":1795933033,
     "wof:name":"Papahoro",
     "wof:parent_id":85676731,
     "wof:placetype":"locality",

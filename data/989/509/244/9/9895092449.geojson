@@ -9,6 +9,19 @@
     "geom:bbox":"-138.93792,-9.74148,-138.93792,-9.74148",
     "geom:latitude":-9.74148,
     "geom:longitude":-138.93792,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"98723",
+    "gn:asciiname":"Anahi",
+    "gn:country_code":"PF",
+    "gn:dem":48,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12042261,
+    "gn:latitude":-9.74148,
+    "gn:longitude":-138.93792,
+    "gn:modification_date":"2024-06-04",
+    "gn:name":"Anahi",
+    "gn:timezone":"Pacific/Marquesas",
     "iso:country":"PF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85676745 (Marquesas Islands), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12042261: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12042261"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092449,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795933033,
     "wof:name":"Anahi",
     "wof:parent_id":85676745,
     "wof:placetype":"locality",

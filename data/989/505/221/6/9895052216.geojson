@@ -9,6 +9,19 @@
     "geom:bbox":"-149.48219,-23.39552,-149.48219,-23.39552",
     "geom:latitude":-23.39552,
     "geom:longitude":-149.48219,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"98753",
+    "gn:asciiname":"Tehaunatieva",
+    "gn:country_code":"PF",
+    "gn:dem":8,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12043873,
+    "gn:latitude":-23.39552,
+    "gn:longitude":-149.48219,
+    "gn:modification_date":"2024-06-04",
+    "gn:name":"Tehaunatieva",
+    "gn:timezone":"Pacific/Tahiti",
     "iso:country":"PF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85676741 (Austral Islands), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12043873: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12043873"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895052216,
-    "wof:lastmodified":1795735126,
+    "wof:lastmodified":1795933033,
     "wof:name":"Tehaunatieva",
     "wof:parent_id":85676741,
     "wof:placetype":"locality",
